@@ -1,3 +1,5 @@
+
+
 # MPIR Binary on Windows
 
 This project include MPIR 3.0.0 `win32|x64` `Debug|Release` `LIB|DLL` `MT|MD` binary which is built by Visual C++ 15.
@@ -44,6 +46,6 @@ note:
 
 1. This Binary include `/MT` & `/MD` in 'lib'.
 
-2. There is a bug in yasm 1.3.0, use old version or rebuid it from newest in GitHub.
+2. There is a bug in yasm 1.3.0, use old version or rebuild it from newest in GitHub.
 
 3. Configure in VS, you can use variables to import .lib file, like this : `MPIR-Binary\lib\MD\$(Platform)\$(Configuration)\mpir.lib`.
